@@ -57,7 +57,8 @@ class MoveSelector:
         Returns:
             Selected chess move.
         """
-        if len(legal_moves) == 0:            raise ValueError("No legal moves provided")
+        if len(legal_moves) == 0:
+            raise ValueError("No legal moves provided")
         if move_logits.ndim != 1:
             raise ValueError("move_logits must be a one-dimensional tensor")
         if len(legal_moves) != len(move_logits):
